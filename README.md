@@ -1,2 +1,2 @@
-# simple-llm
-just random codes notbooks anything related with ia 
+# ML_CODES
+just random codes AND notbooks RELATED WITH ML OR DL . 
